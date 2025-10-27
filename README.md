@@ -29,7 +29,7 @@
 
 ### Step 2: Add SDK to Your Project
 
-- Copy `jni-lib.jar` to your project's `libs` folder.
+- Copy `mapnests-v4.0.0.jar` to your project's `libs` folder.
 
 ### Step 3: Add Dependencies
 
